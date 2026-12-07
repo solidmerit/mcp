@@ -1,0 +1,10 @@
+{
+  "name": "solidmerit",
+  "version": "1.0.0",
+  "description": "Free read-only Google Business Profile audit: Merit Score (0-100), reply rate, top 3 local competitors, sample AI replies, and a shareable audit link.",
+  "author": "Accelerating Progress Inc.",
+  "homepage": "https://solidmerit.com/for-agents",
+  "repository": "https://github.com/solidmerit/mcp",
+  "mcpConfig": "mcp_config.json",
+  "skills": ["skills/solidmerit-audit"]
+}
